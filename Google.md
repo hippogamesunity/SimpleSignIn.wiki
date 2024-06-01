@@ -1,5 +1,5 @@
 ### Welcome to Simple Google Sign-In wiki!
-The asset provides Google sign-in with OAuth 2.0 for Android, iOS, Windows, macOS, Universal Windows Platform (UWP) and WebGL apps made with Unity.
+The asset provides Google sign-in with OAuth 2.0 for Android, iOS, Windows, macOS, Universal Windows Platform (UWP) and WebGL apps made with Unity. You can also get access tokens to make REST API calls to other Google services.
 
 ### Benefits
 * Cross-platform user auth for cross-platform games and apps
