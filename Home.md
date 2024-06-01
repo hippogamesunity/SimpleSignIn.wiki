@@ -1,1 +1,8 @@
-Welcome to the SimpleSignIn wiki!
+**Simple Sign In** is a set of assets for Unity available on Unity Asset Store. They are used to authenticate users with OAuth 2.0 and make REST API calls.
+
+* [Simple GoogleSign-In](https://github.com/hippogamesunity/SimpleSignIn/wiki/Google)
+* [Simple Apple Sign-In](https://github.com/hippogamesunity/SimpleSignIn/wiki/Apple)
+* [Simple Facebook Sign-In](https://github.com/hippogamesunity/SimpleSignIn/wiki/Facebook)
+* [Simple X Sign-In](https://github.com/hippogamesunity/SimpleSignIn/wiki/X)
+* [Simple Telegram Sign-In](https://github.com/hippogamesunity/SimpleSignIn/wiki/Telegram)
+* [Simple Microsoft Sign-In](https://github.com/hippogamesunity/SimpleSignIn/wiki/Microsoft)
