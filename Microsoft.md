@@ -106,6 +106,7 @@ The asset provides Microsoft sign-in with OAuth 2.0 for Android, iOS, Windows, m
 * [Discord](https://discord.gg/4ht2AhW)
 
 ### Links
-* For Mobile & Desktop: https://developers.google.com/identity/protocols/oauth2/native-app
-* For WebGL: https://developers.google.com/identity/protocols/oauth2/javascript-implicit-flow
-* Samples: https://github.com/googlesamples/oauth-apps-for-windows
+* [Microsoft Entra admin center](https://entra.microsoft.com/)
+* [Microsoft identity platform and OAuth 2.0 authorization code flow](https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-auth-code-flow)
+* [OpenID configuration](https://login.microsoftonline.com/common/v2.0/.well-known/openid-configuration)
+* [Validate tokens](https://learn.microsoft.com/en-us/entra/identity-platform/id-tokens#validate-tokens)
