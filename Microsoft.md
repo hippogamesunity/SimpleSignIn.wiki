@@ -50,10 +50,10 @@ The asset provides Microsoft sign-in with OAuth 2.0 for Android, iOS, Windows, m
 ### Setup steps
 1) Visit [Microsoft Entra admin center](https://entra.microsoft.com/)
 2) Navigate to `Applications > App registrations` and press `New registration`
-3) Enter your app name, choose `Supported account types = Personal Microsoft accounts only` and press `Register`
-4) Navigate to `App registrations`, select your app and copy `Application (client) ID` from `Overview`
+3) Enter your app name, choose `Supported account types = Personal Microsoft accounts only` and press `Register` [[Screenshot]](https://github.com/hippogamesunity/SimpleSignIn/blob/main/Screenshots/Microsoft/RegisterApp.png?raw=true)
+4) Navigate to `App registrations`, select your app and copy `Application (client) ID` from `Overview` [[Screenshot]](https://github.com/hippogamesunity/SimpleSignIn/blob/main/Screenshots/Microsoft/GetClientId.png?raw=true)
 5) Navigate to `Authentication`, press `Add a platform` in `Platform configurations` and chose `Mobile and desktop applications` type
-6) Add the following `Redirect URIs`: `simple.oauth://oauth2/ms`, `https://hippogames.dev/api/oauth/redirect`, `http://localhost` and press `Save`
+6) Add the following `Redirect URIs`: `simple.oauth://oauth2/ms`, `https://hippogames.dev/api/oauth/redirect`, `http://localhost` and press `Save` [[Screenshot]](https://github.com/hippogamesunity/SimpleSignIn/blob/main/Screenshots/Microsoft/RedirectURIs.png?raw=true)
 7) Return to Unity and configure `Resources/MicrosoftAuthSettings.asset`
 	* Set `Client Id` from step 4
 	* Set `Client Uri Scheme` from Preconditions
