@@ -53,7 +53,7 @@ The asset provides Google sign-in with OAuth 2.0 for Android, iOS, Windows, macO
 * For **Editor**: Set `Allow downloads over HTTP = Always allowed` (Unity 2022+)
 
 ### Setup steps
-1) Visit https://console.cloud.google.com/apis/credentials
+1) Visit [Google Cloud > Credentials](https://console.cloud.google.com/apis/credentials)
 2) Create a new app if needed
 3) Create OAuth client ID
 	* For **Android, iOS, macOS, Windows and UWP**: select `iOS` (for all 3 platforms, it's not a typo) and fill `Bundle ID` with your app `Custom URI scheme` or `Protocol` (see Preconditions). **AGAIN, IT SHOULD BE EXACTLY** `iOS` (this is the most common mistake)! ![CredentialsUniversal](https://github.com/hippogamesunity/SimpleSignIn/blob/main/Screenshots/Google/CredentialsUniversal.png?raw=true)
