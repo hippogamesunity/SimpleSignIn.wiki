@@ -1,4 +1,4 @@
-**Simple Sign In** is a set of assets for Unity available on Unity Asset Store. They are used to authenticate users with OAuth 2.0 and make REST API calls.
+**Simple Sign-In** is a collection of assets for Unity available on Unity Asset Store. They are used to authenticate users with OAuth 2.0 and make REST API calls.
 
 * [Simple GoogleSign-In](https://github.com/hippogamesunity/SimpleSignIn/wiki/Google)
 * [Simple Apple Sign-In](https://github.com/hippogamesunity/SimpleSignIn/wiki/Apple)
