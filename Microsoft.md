@@ -53,7 +53,7 @@ The asset provides Microsoft sign-in with OAuth 2.0 for Android, iOS, Windows, m
 3) Enter your app name, choose `Supported account types = Personal Microsoft accounts only` and press `Register` [[Screenshot]](https://github.com/hippogamesunity/SimpleSignIn/blob/main/Screenshots/Microsoft/RegisterApp.png?raw=true)
 4) Navigate to `App registrations`, select your app and copy `Application (client) ID` from `Overview` [[Screenshot]](https://github.com/hippogamesunity/SimpleSignIn/blob/main/Screenshots/Microsoft/GetClientId.png?raw=true)
 5) Navigate to `Authentication`, press `Add a platform` in `Platform configurations` and chose `Mobile and desktop applications` type
-6) Add `simple.oauth://oauth2/ms` (USE YOUR custom URI scheme from Preconditions, leave the same path `oauth2/ms`) to `Redirect URIs` and press `Configure`, then add `http://localhost` to `Redirect URIs` and press `Save`
+6) Add `simple.oauth://oauth2/ms` (**USE YOUR** custom URI scheme from Preconditions, but leave the same path `oauth2/ms`) to `Redirect URIs` and press `Configure`, then add `http://localhost` to `Redirect URIs` and press `Save`
 7) Press `Add a platform` in `Platform configurations` and choose `Single-page application`
 8) Add `https://hippogames.dev/api/oauth/redirect` to `Redirect URIs`, check `Access tokens` and `ID tokens` and press `Configure`
 9) Ensure you have the same setup as on [[Screenshot]](https://github.com/hippogamesunity/SimpleSignIn/blob/main/Screenshots/Microsoft/RedirectURIs.png?raw=true)
