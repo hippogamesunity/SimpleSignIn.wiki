@@ -17,3 +17,7 @@
 
 ### Google sign-in doesn't work from emulators
 * For security reasons Google allows OAuth in trusted browsers only. Requests from embedded browsers (web views) and emulators may be blocked;
+
+# Facebook
+### URL Blocked
+* At first, make sure you've added a correct URL to `Facebook Login > Settings > Valid OAuth Redirect URIs`. If you run inside the Editor, then the callback to "localhost" is being used. It's allowed only for apps that have `App Mode: Development`. The demo scene will not work inside the Editor is your app is set to `App Mode: Life`. If you still get the error, please check the asset with default settings (create a new project and make fresh assert install), it should work both inside the Editor and for builds for any platform.
