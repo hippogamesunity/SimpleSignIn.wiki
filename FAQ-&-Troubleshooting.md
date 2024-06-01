@@ -11,6 +11,9 @@
 * Check custom URI scheme in AndroidManifest.xml;
 * Some web browsers may block deep links by default (like Samsung Browser). We guaranty support for Google Chrome, Safari and Firefox;
 
+### Sign-in doesn't work in emulators and embedded browsers
+* We guaranty support for Google Chrome, Safari and Firefox. Requests from embedded browsers (web views) and emulators may be blocked;
+
 # Google
 ### Google shows errors in the sign in window
 * Check OAuth client ID that you've created in Google Cloud;
