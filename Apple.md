@@ -77,6 +77,7 @@ The asset provides [Sign in with Apple] using OAuth 2.0 for Android, iOS, Window
 * Check [Manual cancellation](https://github.com/hippogamesunity/SimpleSignIn/wiki/Manual-cancellation) if needed.
 
 ### Security concerns
+* Please refer to [User data disclosure](https://github.com/hippogamesunity/SimpleSignIn/wiki#user-data-disclosure)
 * It's recommended to deploy your own trusted `Authorization Middleware` to handle sensitive data. Please refer to [Authorization Middleware](https://github.com/hippogamesunity/SimpleSignIn/wiki/Authorization-Middleware) article.
 * Another concern is storing p8 `Private Key` inside the app, and the solution is moving all code responsible for exchanging access tokens (`AppleAuth.PerformCodeExchange`) to your backend.
 * You can implement `id_token` [signature validation](https://developer.apple.com/documentation/sign_in_with_apple/fetch_apple_s_public_key_for_verifying_token_signature).
