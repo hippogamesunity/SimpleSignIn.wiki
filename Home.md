@@ -7,11 +7,13 @@
 * [Simple Telegram Sign-In](https://github.com/hippogamesunity/SimpleSignIn/wiki/Telegram)
 * [Simple Microsoft Sign-In](https://github.com/hippogamesunity/SimpleSignIn/wiki/Microsoft)
 
-### Platform features
-| Feature / Platform | Google | Apple | Facebook | X (Twitter) | Telegram | Microsoft | VK |
+### User data available
+| Data / Platform | Google | Apple | Facebook | X (Twitter) | Telegram | Microsoft | VK |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Name | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ |
-| Email | ⬤ | ⬤ | ⬤ |  |  | ⬤ | ⬤ |
+| Email | ⬤ | ⬤ | ⬤ | @ | @ | ⬤ | ⬤ |
 | Access token | ⬤ | ⬤ | ⬤ | ⬤ |  | ⬤ | ⬤ |
 | Refresh token | ⬤ | ⬤ | ⬤ |  |  | ⬤ |  |
 | ID Token (JWT) | ⬤ | ⬤ | ⬤ |  |  | ⬤ |  |
+
+@ = username returned instead of email
