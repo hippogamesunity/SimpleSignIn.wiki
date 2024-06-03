@@ -101,6 +101,7 @@ The asset provides Google sign-in with OAuth 2.0 for Android, iOS, Windows, macO
 * It's recommended to deploy your own trusted `Authorization Middleware` to handle sensitive data. Please refer to [Authorization Middleware](https://github.com/hippogamesunity/SimpleSignIn/wiki/Authorization-Middleware) article.
 
 ### Notes
+* Please refer to [User data disclosure](https://github.com/hippogamesunity/SimpleSignIn/wiki#user-data-disclosure)
 * Google OpenID is not the same as Play Games ID (Google Play Game Services), but they both have the same user email
 * Don't use default credentials that come with the asset in production, they are for test purposes only and can be disabled/blocked
 * You can use the same `iOS` credentials for Android, iOS, Windows and UWP
