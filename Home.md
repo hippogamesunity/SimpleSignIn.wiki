@@ -16,4 +16,4 @@
 | Refresh token | ⬤ | ⬤ | ⬤ |  |  | ⬤ |  |
 | ID Token (JWT) | ⬤ | ⬤ | ⬤ |  |  | ⬤ |  |
 
-@ = username returned instead of email
+@ = `username` is returned instead of `email`
