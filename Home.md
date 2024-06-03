@@ -6,3 +6,12 @@
 * [Simple X Sign-In](https://github.com/hippogamesunity/SimpleSignIn/wiki/X)
 * [Simple Telegram Sign-In](https://github.com/hippogamesunity/SimpleSignIn/wiki/Telegram)
 * [Simple Microsoft Sign-In](https://github.com/hippogamesunity/SimpleSignIn/wiki/Microsoft)
+
+### Platform features
+| Feature / Platform | Google | Apple | Facebook | X (Twitter) | Telegram | Microsoft | VK |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Name | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ |
+| Email | ⬤ | ⬤ | ⬤ |  |  | ⬤ | ⬤ |
+| Access token | ⬤ | ⬤ | ⬤ | ⬤ |  | ⬤ | ⬤ |
+| Refresh token | ⬤ | ⬤ | ⬤ |  |  | ⬤ |  |
+| ID Token (JWT) | ⬤ | ⬤ | ⬤ |  |  | ⬤ |  |
