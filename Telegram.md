@@ -62,6 +62,7 @@ The asset provides Telegram sign-in for Android, iOS, Windows, macOS, Universal 
 * You can use this asset with `async` methods, just refer to `TelegramAuthAsync.cs` for examples.
 
 ### Notes
+* Please refer to [User data disclosure](https://github.com/hippogamesunity/SimpleSignIn/wiki#user-data-disclosure)
 * Don't use default credentials that come with the asset in production, they are for test purposes only and can be disabled/blocked
 * Check [Manual cancellation](https://github.com/hippogamesunity/SimpleSignIn/wiki/Manual-cancellation) if needed
 
