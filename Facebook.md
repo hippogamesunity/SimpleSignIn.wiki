@@ -95,6 +95,7 @@ The asset provides Facebook sign-in with OAuth 2.0 for Android, iOS, Windows, Ma
 * Consider deploying your own `Authorization Middleware`
 
 ### Notes
+* Please refer to [User data disclosure](https://github.com/hippogamesunity/SimpleSignIn/wiki#user-data-disclosure)
 * Don't use the default `App ID` and `Custom URI scheme` that come with the asset in production, they are for test purposes only and can be disabled/blocked
 * Don't forget to send your Facebook app for review to remove limitations
 * Don't forget to leave a review on the Asset Store
