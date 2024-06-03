@@ -84,6 +84,7 @@ The asset provides VK (Vkontakte) sign-in with OAuth 2.0 for Android, iOS, Windo
 * It's recommended to deploy your own trusted `Authorization Middleware` to handle sensitive data. Please refer to [Authorization Middleware](https://github.com/hippogamesunity/SimpleSignIn/wiki/Authorization-Middleware) article.
 
 ### Notes
+* Please refer to [User data disclosure](https://github.com/hippogamesunity/SimpleSignIn/wiki#user-data-disclosure)
 * Don't use default `App ID`, `Secure key` and `Custom URI Scheme` that come with the asset in production, they are for test purposes only and can be disabled/blocked
 * Don't forget to leave a review on the Asset Store
 
