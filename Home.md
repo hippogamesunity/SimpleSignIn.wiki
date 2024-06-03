@@ -7,7 +7,7 @@
 * [Simple Telegram Sign-In](https://github.com/hippogamesunity/SimpleSignIn/wiki/Telegram)
 * [Simple Microsoft Sign-In](https://github.com/hippogamesunity/SimpleSignIn/wiki/Microsoft)
 
-### User data available
+### User data disclosure
 | Data / Platform | Google | Apple | Facebook | X (Twitter) | Telegram | Microsoft | VK |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Name | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ |
