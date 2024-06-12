@@ -67,7 +67,8 @@ The asset provides Facebook sign-in with OAuth 2.0 for Android, iOS, Windows, Ma
 3) Make sure that `Facebook Login` is added to `Products` (add if not)
 4) Navigate to `Facebook Login > Settings > Valid OAuth Redirect URIs` and add `https://hippogames.dev/api/oauth/redirect`
 5) Copy `App ID`
-6) Configure `Resources/FacebookAuthSettings.asset`
+6) Set `App Mode: Live` and prepare your app for review (optional)
+7) Return to Unity and configure `Resources/FacebookAuthSettings.asset`
 	* For **Android, iOS, macOS, Windows and UWP**: set `Client ID` (which is `App ID`) and `Custom URI scheme` (or `Protocol`)
 	* For **WebGL**: set `Client ID` (which is `App ID`) only
 
