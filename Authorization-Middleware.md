@@ -1,6 +1,6 @@
 Platforms that implement OAuth 2.0 can return data (like auth codes) by redirecting to `Redirect URI` (data is returned as parameters using GET or POST). A web page where users perform sign-in is called `Authorization Endpoint` and the process of returning data is called `OAuth Redirect`.
 
-Some platforms like Google or X support deep links for `Redirect URI`, so they can transfer auth codes directly to your app. Other platforms like Facebook or Telegram require `Redirect URI` to be `https` protocol, this means they can only return auth codes to websites. In this case we need `Authorization Middleware` that will handle redirect from `Authorization Endpoint` and forward data to your app (using deep linking or with a web request from the app when it's activated).
+Some platforms like Google or X support deep links for `Redirect URI`, so they can transfer auth codes directly to your app. Other platforms like Facebook or Telegram require `Redirect URI` to be `https` protocol, this means they can only return auth codes to websites. On another hand, some platforms like WebGL don't support deep linking at all. In this case we need `Authorization Middleware` that will handle redirect from `Authorization Endpoint` and forward data to your app (using deep linking or with a web request from the app when it's activated).
 
 ### How does it work?
 1. The app creates random unique `state` (which can be GUID). It will be also required for building an URL to `Authorization Endpoint` later.
