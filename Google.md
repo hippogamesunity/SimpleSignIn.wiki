@@ -89,7 +89,7 @@ The asset provides Google sign-in with OAuth 2.0 for Android, iOS, Windows, macO
 
 ### Next steps (optional)
 * You can add extra access scopes in `Resources/GoogleAuthSettings.asset`
-* If you have a backend (server), send `TokenResponse` to it (to avoid tapmering user data when sending from clients to your server)
+* If you have a backend (server), send `TokenResponse` to it (to avoid tampering user data when sending from clients to your server)
 * Validate `JSON Web Token (JWT)` encoded in `TokenResponse.IdToken` on your server (refer to `JWT` class for parsing and signature validation example)
 * For **Editor and Windows (optional)**, you can modify `StandaloneTemplate.html` (used by the loopback flow) to edit the message "Success! Please close the browser tab and return to the app."
 * For **Windows**, check [Settings for Windows](https://github.com/hippogamesunity/SimpleSignIn/wiki/Settings-for-Windows)
