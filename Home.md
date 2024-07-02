@@ -12,11 +12,10 @@
 | Data / Platform | Google | Apple | Facebook | X (Twitter) | Telegram | Microsoft | TikTok | VK |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Name | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ |
-| Email | ⬤ | ⬤ | ⬤ | @ | @ | ⬤ | @* | ⬤ |
+| Email | ⬤ | ⬤ | ⬤ |  |  | ⬤ |  | ⬤ |
+| Username |  |  |  | ⬤ | ⬤ |  | ◍ |  |
 | Access token | ⬤ | ⬤ | ⬤ | ⬤ |  | ⬤ | ⬤ | ⬤ |
 | Refresh token | ⬤ | ⬤ | ⬤ |  |  | ⬤ |  | ⬤ |
 | ID Token (JWT) | ⬤ | ⬤ | ⬤ |  |  | ⬤ |  |  |
 
-@ - `username` is returned instead of `email`
-
-@* - extra scopes need to be added to receive `username` (refer to platform API docs)
+◍ - extra scopes need to be added to receive `username` (refer to platform API docs)
