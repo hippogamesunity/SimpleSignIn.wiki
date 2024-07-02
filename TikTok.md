@@ -36,9 +36,9 @@ The asset provides TikTok sign-in with OAuth 2.0 for Android, iOS, Windows, macO
 	- The app obtains `code` from `Authorization Middleware` with a POST request
 	- Further workflow is the same (exchanging `code` for `access token`, requesting user data)
 	
-* For **Windows (Standalone), Universal Windows Platform (UWP) and macOS (OSX)** (platforms that support deep linking):
+* For **Windows (Standalone), Universal Windows Platform (UWP) and macOS (OSX)**:
 	- TikTok doesn't support deep links for these platforms (even if they support deep linking)
-	- Desktop app type should be used by design (with Loopback flow)
+	- `Desktop` app type should be used by design (with Loopback flow)
 	- As a last resort, this assets provides a workaround for these platforms to enable deep linking (Android or iOS behaviour simulation will be used)
 
 ### Preconditions
