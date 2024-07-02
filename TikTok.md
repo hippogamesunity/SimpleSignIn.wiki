@@ -69,7 +69,7 @@ The asset provides TikTok sign-in with OAuth 2.0 for Android, iOS, Windows, macO
 	- Note: Sandbox will work for these accounts only
 9) Return to Unity, select `SimpleSignIn/TikTok/Resources/TikTokAuthSettings`
 	- set `Client Key` and `Client Secret` (refer to step 4)
-	- set `Custom Uri Scheme` refer to (Preconditions)	
+	- set `Custom Uri Scheme` (refer to Preconditions)	
 	- set `Access Scopes` (should be the same as in app configuration)
 	- set `User Fields` (they should be covered by your access scopes)
 	- for Android: set `Android Sha256 Fingerprint`  (refer to step 5, it should be exactly the same as in app configuration)
