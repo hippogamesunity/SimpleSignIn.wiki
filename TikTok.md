@@ -129,7 +129,6 @@ But there is a trick when the app will introduce itself to TikTok as an Android 
 * [Discord](https://discord.gg/4ht2AhW)
 
 ### Links
-* [TikTok Entra admin center](https://entra.TikTok.com/)
-* [TikTok identity platform and OAuth 2.0 authorization code flow](https://learn.TikTok.com/en-us/entra/identity-platform/v2-oauth2-auth-code-flow)
-* [OpenID configuration](https://login.TikTokonline.com/common/v2.0/.well-known/openid-configuration)
-* [Validate tokens](https://learn.TikTok.com/en-us/entra/identity-platform/id-tokens#validate-tokens)
+* [Login Kit](https://developers.tiktok.com/doc/login-kit-overview/)
+* [Manage User Access Tokens](https://developers.tiktok.com/doc/login-kit-manage-user-access-tokens/)
+* [Get User Info](https://developers.tiktok.com/doc/tiktok-api-v2-get-user-info)
