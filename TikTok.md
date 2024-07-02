@@ -39,7 +39,7 @@ The asset provides TikTok sign-in with OAuth 2.0 for Android, iOS, Windows, macO
 * For **Windows (Standalone), Universal Windows Platform (UWP) and macOS (OSX)**:
 	- TikTok doesn't support deep links for these platforms (even if they support deep linking)
 	- `Desktop` app type should be used by design (with Loopback flow)
-	- As a last resort, my asset provides a workaround for these platforms to enable deep linking (Android or iOS behaviour simulation will be used)
+	- As a last resort, my asset provides a [workaround](https://github.com/hippogamesunity/SimpleSignIn/wiki/TikTok#deep-linking-workaround-for-windows-uwp-and-macos) for these platforms to enable deep linking (Android or iOS behaviour simulation will be used)
 
 ### Preconditions
 * For **Android, iOS, macOS, Windows and UWP** (platforms that support deep linking): **COME UP WITH** your `Custom URI scheme` (or `Protocol`). It MUST contain the period symbol `.` and small alphanumeric symbols only (no spaces, no undercores). In my example it is `simple.oauth`, but it can be ` jelly.bean` (**note** that `Custom URI scheme` is not the same as your actual package name or bundle id).
