@@ -121,6 +121,7 @@ The asset provides TikTok sign-in with OAuth 2.0 for Android, iOS, Windows, macO
 By design, you should use `Desktop` app configuration and Loopback flow. But there are 2 disadvantages:
 1) Users are not redirected to the app automatically (they see the message `Now you can return to the app` defined in `Resources\StandaloneTemplate`)
 2) For UWP, you will not pass app review with `InternetClientServer` capability (required to listen to `http://localhost` in Loopback flow)
+
 But there is a trick when the app will introduce itself to TikTok as an Android (or iOS) app when building authorization URL (`device_platform=android` or `device_platform=iphone`). To enable this feature, go to `TikTokAuthSettings` and set `Deep linking workarounds`. Please note, that you will need a real Android (or iOS) app configured and reviewed.
 
 ### Support
