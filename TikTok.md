@@ -98,7 +98,7 @@ The asset provides TikTok sign-in with OAuth 2.0 for Android, iOS, Windows, macO
 
 ### Next steps (optional)
 * Complete app review (the most complicated step) and switch to `Production` (don't forget to provide valid app details)
-* You can add extra access scopes in `Resources/TikTokAuthSettings`
+* You can add extra access scopes in `Resources/TikTokAuthSettings` (`UserInfo` should be extended as well)
 * If you have a backend (server), send `TokenResponse` to it (to avoid tampering user data when sending from clients to your server)
 * For **Editor and Windows (optional)**, you can modify `StandaloneTemplate.html` (used by Loopback flow) to edit the message "Success! Please close the browser tab and return to the app."
 * For **Windows**, check [Settings for Windows](https://github.com/hippogamesunity/SimpleSignIn/wiki/Settings-for-Windows)
