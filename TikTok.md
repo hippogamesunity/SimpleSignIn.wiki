@@ -5,7 +5,7 @@ The asset provides TikTok sign-in with OAuth 2.0 for Android, iOS, Windows, macO
 * Cross-platform user auth for cross-platform games and apps
 * No plugins, no 3rd party libs, no dependencies
 * No impact to build size
-* Get access tokens for integration with other TikTok services
+* Get access tokens to make API calls
 * More security for client-server apps (get an access token on a client, get all user data on a server to avoid **tampering**)
 * [SFSafariViewController](https://developer.apple.com/documentation/safariservices/sfsafariviewcontroller) is used on iOS (required by App Store review)
 * Deep linking for Windows (UNITY_STANDALONE_WIN)
