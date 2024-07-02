@@ -18,4 +18,5 @@
 | ID Token (JWT) | ⬤ | ⬤ | ⬤ |  |  | ⬤ |  |  |
 
 @ - `username` is returned instead of `email`
+
 @* - extra scopes need to be added to receive `username` (refer to platform API docs)
