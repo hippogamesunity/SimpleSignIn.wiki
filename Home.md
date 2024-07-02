@@ -9,12 +9,13 @@
 * [Simple Microsoft Sign-In](https://github.com/hippogamesunity/SimpleSignIn/wiki/Microsoft)
 
 ### User data disclosure
-| Data / Platform | Google | Apple | Facebook | X (Twitter) | Telegram | Microsoft | VK |
-| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Name | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ |
-| Email | ⬤ | ⬤ | ⬤ | @ | @ | ⬤ | ⬤ |
-| Access token | ⬤ | ⬤ | ⬤ | ⬤ |  | ⬤ | ⬤ |
-| Refresh token | ⬤ | ⬤ | ⬤ |  |  | ⬤ |  |
-| ID Token (JWT) | ⬤ | ⬤ | ⬤ |  |  | ⬤ |  |
+| Data / Platform | Google | Apple | Facebook | X (Twitter) | Telegram | Microsoft | TikTok | VK |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Name | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ |
+| Email | ⬤ | ⬤ | ⬤ | @ | @ | ⬤ | @* | ⬤ |
+| Access token | ⬤ | ⬤ | ⬤ | ⬤ |  | ⬤ | ⬤ | ⬤ |
+| Refresh token | ⬤ | ⬤ | ⬤ |  |  | ⬤ |  | ⬤ |
+| ID Token (JWT) | ⬤ | ⬤ | ⬤ |  |  | ⬤ |  |  |
 
-@ = `username` is returned instead of `email`
+@ - `username` is returned instead of `email`
+@* - extra scopes need to be added to receive `username` (refer to platform API docs)
