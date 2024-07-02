@@ -27,4 +27,4 @@
 
 # TikTok
 ### How to get [App signature] and [Signing certificate fingerprints] for Android?
-For Sandbox, you can just use `00000000000000000000000000000000` and `00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000` values. For Production, use `keytool -list -v -keystore [xxx] -keypass [xxx]` (you can find it inside your JDK installation or here: `C:\Program Files\Unity\Hub\Editor\XXX\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK\bin\keytool.exe`)
+For Sandbox, you can just use `00000000000000000000000000000000` and `00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000` values. For Production, use `keytool -list -v -keystore [xxx] -keypass [xxx]` (you can find it inside your JDK installation or here: `C:\Program Files\Unity\Hub\Editor\xxx\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK\bin\keytool.exe`).
