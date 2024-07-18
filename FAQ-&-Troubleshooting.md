@@ -14,6 +14,9 @@
 ### Sign-in doesn't work in emulators and embedded browsers
 * We guaranty support for Google Chrome, Safari and Firefox. Requests from embedded browsers (web views) and emulators may be blocked;
 
+### Undefined symbol: _OBJC_CLASS_$_SFSafariViewController
+In Unity, make sure that `Plugins/iOS/SafariViewController.mm` exists. Select it, navigate to `Rarely used frameworks` and enable `SafariServices`. Rebuild your Xcode project.
+
 # Google
 ### Google shows errors in the sign in window
 * Check OAuth client ID that you've created in Google Cloud;
