@@ -17,7 +17,7 @@
 ### Undefined symbol: _OBJC_CLASS_$_SFSafariViewController
 In Unity, make sure that `Plugins/iOS/SafariViewController.mm` exists. Select it, navigate to `Rarely used frameworks` and enable `SafariServices`. Rebuild your Xcode project.
 
-### [WebGL/Safari] Nothing happens when I click [Sign In] (no OAuth screen shown)
+### [WebGL/Safari] Nothing happens when I click [Sign In] (the OAuth screen not showing up)
 Safari is relatively more strict when compared to Chrome or Firefox, in terms of handling browser permissions. And then there’s limitations of Application.OpenURL API for WebGL. You can allow popups from Safari settings. Unfortunately, there is nothing we can do on Unity side, except warning users about using Safari.
 
 # Google
