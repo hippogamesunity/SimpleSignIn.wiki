@@ -55,6 +55,7 @@ The asset provides [Sign in with Apple] using OAuth 2.0 for Android, iOS, Window
 	- set `Private Key Id` from Step 15
 	- set `Private Key` (copy entire content of the p8 file downloaded in Step 14) 
 	- set `Custom URI Scheme` from Preconditions
+18) Make sure that system time on your device is synchronized and has a valid Time Zone (it's important for `client_secret` generation)
 
 ### Checklist
 - [x] `Custom URI scheme` is picked, and it has a different value than `simple.oauth`
