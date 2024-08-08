@@ -89,6 +89,7 @@ The asset provides [Sign in with Apple] using OAuth 2.0 for Android, iOS, Window
 * The App Store review team may reject your app if you don't use native SDK for `Sign in with Apple`.
 * `BouncyCastle.Crypto.dll` is used to create JWT signed with ES256 (`client_secret` required for making API calls). This results in build size overhead. No .NET alternatives found yet.
 * Validating `id_token` signature is not implemented yet. `BouncyCastle.Crypto.dll` can be used for this.
+* When exchanging an auth code, it's important to have valid system time on client's device, otherwise you will get `invalid_client` error.
 
 ### Support
 * [Discord](https://discord.gg/4ht2AhW)
