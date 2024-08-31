@@ -10,7 +10,7 @@ As [Tutorials/Google](https://docs.unity.com/ugs/en-us/manual/authentication/man
 4. Refer to `Example.cs` and find `UnityAuthenticationWithIdToken()`
 	- Get ID Token with `GoogleAuth.GetIdTokenAsync()`
 	- Initialize AuthenticationService
-	- Call SignInWithGooglePlayGamesAsync with your ID Token
+	- Call SignInWithGoogleAsync with your ID Token
 
 ### Limitations
 We use different credentials for different platforms, and they have different Client ID. Unfortunately, Google Identity Provider accepts the only Client ID, so we can't make it work for all platforms. In fact, Unity Authentication Service just validates "aud" property of ID Token (JWT), and it's expected to be the same as that was used to obtaint the ID Token. If you're making a game for Android/iOS/UWP, this is not an issue for you.
