@@ -1,5 +1,5 @@
 # DISCLAIMER
-I'm not a developer of **Unity Authentication Service** and can't provide support about it. Please consider this article as some experience share.
+I'm not a developer of **Unity Authentication Service** and can't provide support for it. Please consider this article as some experience share.
 Before you start, please refer to [Unity Player Accounts](https://docs.unity.com/ugs/en-us/manual/authentication/manual/unity-player-accounts).
 
 # Google
