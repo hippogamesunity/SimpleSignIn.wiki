@@ -3,7 +3,7 @@ I'm not a developer of **Unity Authentication Service** and can't provide suppor
 Before you start, please refer to [Unity Player Accounts](https://docs.unity.com/ugs/en-us/manual/authentication/manual/unity-player-accounts).
 
 ## Google
-As [Tutorials/Google](https://docs.unity.com/ugs/en-us/manual/authentication/manual/platform-signin-google) article says, we can use `AuthenticationService.Instance.SignInWithGoogleAsync` which accepts Id Token (JWT). Id Token is an encoded string that contains all requested information about the user and is signed with a sigital signature.
+As [Tutorials/Google](https://docs.unity.com/ugs/en-us/manual/authentication/manual/platform-signin-google) article says, we can use `AuthenticationService.Instance.SignInWithGoogleAsync` which accepts Id Token (JWT). Id Token is an encoded string that contains all requested information about the user and is signed with a digital signature.
 1. Open Package Manager and import `Authentication` package (import Samples as well).
 2. Open GoogleAuthSettings SO (inside Resources) and copy `Client Id Desktop` (for testing in Editor) or `Client Id Generic` (for testing on Android/iOS/UWP).
 3. Go to `Project Settings > Services > Authentication`, add Google Identity Provider and set `Client ID`. Please refer to Limitations below.
