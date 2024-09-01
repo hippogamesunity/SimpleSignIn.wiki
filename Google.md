@@ -83,10 +83,10 @@ The asset provides Google sign-in with OAuth 2.0 for Android, iOS, Windows, macO
 | Method | Arguments | Description |
 | :--- | :--- | :--- |
 | GoogleAuth | GoogleAuthSettings settings = null | A constructor that accepts an instance of GoogleAuthSettings. If Null is passed, it will load default settings from Resources (GoogleAuthSettings scriptable object). |
-| SignIn | Action<bool, string, UserInfo> callback, bool caching = true | Performs sign-in and returns an instance of User Info with `callback`. If `caching` is True, it will return the previously saved User Info. |
+| SignIn | Action<bool, string, UserInfo> callback, bool caching = true | Performs sign-in and returns an instance of UserInfo with `callback`. If `caching` is True, it will return the previously saved UserInfo. |
 | SignOut | bool revokeAccessToken = false | Performs sign-out. Can revoke Access Token if requested. |
-| GetTokenResponse | Action<bool, string, TokenResponse> callback | Returns an instance of Token Response which contains Access Token and other related information (expiration, type and other). It may also contain Id Token (JWT), if requested with `openid` scope, which contains information about the user. |
-| GetAuthorizationCode | Action<bool, string, string> callback | Returns Authorization Code. It can be exchanged for Access Token later (on your backend, for example). |
+| GetTokenResponse | Action<bool, string, TokenResponse> callback | Returns an instance of TokenResponse which contains AccessToken and other related information (expiration, type and other). It may also contain IdToken (JWT), if requested with `openid` scope, which contains information about the user. |
+| GetAuthorizationCode | Action<bool, string, string> callback | Returns AuthorizationCode. It can be exchanged for AccessToken later (on your backend, for example). |
 | TryResume | Refer to code | This can be called on app startup to continue OAuth. In some scenarios, the app may be terminated while the user performs sign-in on Google website. |
 | SignInAsync | | Async version of SignIn. |
 | GetTokenResponseAsync | | Async version of GetTokenResponse. |
