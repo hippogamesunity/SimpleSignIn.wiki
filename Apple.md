@@ -88,6 +88,9 @@ The asset provides [Sign in with Apple] using OAuth 2.0 for Android, iOS, Window
 * Disable debug logs for production by setting `AppleAuth.DebugLog = false`.
 * Check [Manual cancellation](https://github.com/hippogamesunity/SimpleSignIn/wiki/Manual-cancellation) if needed.
 
+### Unity Authentication Service
+* Refer to [Integration with Unity Authentication Service](https://github.com/hippogamesunity/SimpleSignIn/wiki/Integration-with-Unity-Authentication-Service)
+
 ### Security concerns
 * Please refer to [User data disclosure](https://github.com/hippogamesunity/SimpleSignIn/wiki#user-data-disclosure)
 * It's recommended to deploy your own trusted `Authorization Middleware` to handle sensitive data. Please refer to [Authorization Middleware](https://github.com/hippogamesunity/SimpleSignIn/wiki/Authorization-Middleware) article.
