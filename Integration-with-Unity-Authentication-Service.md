@@ -21,7 +21,7 @@ await authService.SignInWithGoogleAsync(idToken);
 ```
 
 ### Limitations
-We use different credentials for different platforms, and they have different Client ID. Unfortunately, Google Identity Provider accepts the only Client ID, so we can't make it work for all platforms. In fact, Unity Authentication Service just validates "aud" property of ID Token (JWT), and it's expected to be the same as that was used to obtaint the ID Token. If you're making a game for Android/iOS/UWP, this is not an issue for you.
+We use different credentials for different platforms, and they have different Client ID. Unfortunately, Google Identity Provider accepts the only Client ID, so we can't make it work for all platforms. In fact, Unity Authentication Service just validates "aud" property of ID Token (JWT), and it's expected to be the same as that was used to obtaint the ID Token. If you're making a game for Android/iOS/macOS/UWP only, this is not an issue for you.
 
 ### Notes
 * Use [JWT.io](https://jwt.io/) to decode Google JWT. Switch to ES256 algorithm. `Client ID` set for Identity Provider should be exactly the same as `aud` field from JWT (Unity Authentication Service will validate this value only).
