@@ -108,6 +108,8 @@ The asset provides Google sign-in with OAuth 2.0 for Android, iOS, Windows, macO
 * For **Windows**, check [Settings for Windows](https://github.com/hippogamesunity/SimpleSignIn/wiki/Settings-for-Windows)
 * For **WebGL**, consider deploying your own `Authorization Middleware`
 * You can use this asset with `async` methods, just refer to `GoogleAuthAsync.cs` for examples
+
+### Unity Authentication Service
 * Refer to [Integration with Unity Authentication Service](https://github.com/hippogamesunity/SimpleSignIn/wiki/Integration-with-Unity-Authentication-Service)
 
 ### Can I trust Authorization Middleware? Is it secure to use a 3rd party service?
