@@ -82,7 +82,7 @@ The asset provides Google sign-in with OAuth 2.0 for Android, iOS, Windows, macO
 ### API reference for GoogleAuth class
 | Method | Arguments | Description |
 | :--- | :--- | :--- |
-| GoogleAuth | GoogleAuthSettings settings = null | A constructor that accepts an instance of GoogleAuthSettings. If NULL is passed, it will load default settings from Resources (GoogleAuthSettings scriptable object) |
+| GoogleAuth | GoogleAuthSettings settings = null | A constructor that accepts an instance of GoogleAuthSettings. If NULL is passed, it will load default settings from Resources (GoogleAuthSettings scriptable object). |
 | SignIn | Action<bool, string, UserInfo> callback, bool caching = true | Performs sign-in and returns an instance of UserInfo with `callback`. If `caching` is TRUE, it will return the previously saved User Info. |
 | SignOut | bool revokeAccessToken = false | Performs sign-out. Can revoke Access Token if requested. |
 | GetTokenResponse | Action<bool, string, TokenResponse> callback | Returns an instance of Token Response which contains Access Token and other related information (expiration, type and other). It may also contain Id Token (JWT), if requested, which contains information about the user. |
