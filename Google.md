@@ -79,7 +79,7 @@ The asset provides Google sign-in with OAuth 2.0 for Android, iOS, Windows, macO
 5) Build and test
 6) Write a review on the Asset Store :)
 
-### API reference if GoogleAuth class
+### API reference for GoogleAuth class
 | Method | Arguments | Description |
 | :--- | :--- | :--- |
 | GoogleAuth | GoogleAuthSettings settings = null | Constructor that accepts and instance of GoogleAuthSettings. If NULL is passed, it will load default settings from Resources (GoogleAuthSettings scriptable object) |
