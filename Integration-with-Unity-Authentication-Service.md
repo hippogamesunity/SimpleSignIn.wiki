@@ -6,7 +6,7 @@ Before you start, please refer to [Unity Player Accounts](https://docs.unity.com
 Visit [Tutorials > Google](https://docs.unity.com/ugs/en-us/manual/authentication/manual/platform-signin-google). We can use `AuthenticationService.Instance.SignInWithGoogleAsync` which accepts Id Token (JWT). Id Token is an encoded (ES256) string that contains all requested information about the user and is signed with a digital signature.
 1. Open Package Manager and import `Authentication` package (import Samples as well)
 2. Open GoogleAuthSettings SO (inside Resources) and copy `Client Id Desktop` (for testing in Editor) or `Client Id Generic` (for testing on Android/iOS/UWP)
-3. Go to `Project Settings > Services > Authentication`, add Google Identity Provider and set `Client ID` (refer to Limitations below)
+3. Go to `Project Settings > Services > Authentication`, add `Google` Identity Provider and set `Client ID` (refer to Limitations below)
 4. Refer to `Example.cs > UnityAuthenticationWithIdToken()`
 
 ### Code example
@@ -34,7 +34,7 @@ We use different credentials for different platforms, and they have different Cl
 Visit [Tutorials > Apple](https://docs.unity.com/ugs/en-us/manual/authentication/manual/platform-signin-apple). We can use `AuthenticationService.Instance.SignInWithGoogleAsync` which accepts Id Token (JWT). Id Token is an encoded (RS256) string that contains all requested information about the user and is signed with a digital signature.
 1. Open Package Manager and import `Authentication` package (import Samples as well)
 2. Open AppleAuthSettings SO (inside Resources) and copy `Client Id`
-3. Go to `Project Settings > Services > Authentication`, add **Sign-in with Apple** Identity Provider and set `App ID` (use the value from Step 2).
+3. Go to `Project Settings > Services > Authentication`, add `Sign-in with Apple` Identity Provider and set `App ID` (use the value from Step 2).
 4. Refer to `Example.cs > UnityAuthentication()`
 
 ### Code example
