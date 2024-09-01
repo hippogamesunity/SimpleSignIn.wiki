@@ -52,5 +52,8 @@ await authService.SignInWithAppleAsync(idToken);
 * Use [JWT.io](https://jwt.io/) to decode Apple JWT. Switch to ES256 algorithm. `App ID` from Identity Provider should be exactly the same as `aud` field from JWT (Unity Authentication Service will validate this value only).
 * Apple Id Token will contain user info only the first sign-in. Subsequent sign-in attempts will result empty user name in JWT. It's a strange Apple's security limitation.
 
+### Apple Id Token example
+`eyJraWQiOiJUOHRJSjF6U3JPIiwiYWxnIjoiUlMyNTYifQ.eyJpc3MiOiJodHRwczovL2FwcGxlaWQuYXBwbGUuY29tIiwiYXVkIjoiY29tLmNvbXBhbnluYW1lLmF1dGhleGFtcGxlIiwiZXhwIjoxNzI1MzE4NDIwLCJpYXQiOjE3MjUyMzIwMjAsInN1YiI6IjAwMTExMi5lMDk0MDg5YjdkODU0MjQ3OGYyZDg2OWMzOWI4ZjUwOS4yMDQ5Iiwibm9uY2UiOiI0YzJhOGI4ZmE2Yzk0MzAzYmM1Nzk2YWYwMjVlZTBjNyIsImF0X2hhc2giOiJsdGZqVjN6MkcxTUp6VkNBVWNrTG9RIiwiZW1haWwiOiJoaXBwb2dhbWVzdW5pdHlAZ21haWwuY29tIiwiZW1haWxfdmVyaWZpZWQiOnRydWUsImF1dGhfdGltZSI6MTcyNTIzMjAxNiwibm9uY2Vfc3VwcG9ydGVkIjp0cnVlfQ.rRKKr8wkD1Cgyyfd29f2bOp0YDsiMI0mRJeeAk1POrMxRgKZ0xGU2eF99I6JsfLljm2GW8LWKo4tPpY9X16RLWtoDrlgFT6irQwCqGEwiH1i89OASjpasL3XJygh8vNFtvSd1Oz3YvriknoINnlPiIMnuZVQX3hdfv2psmwZotBCQDdxcB6syIEN7S4uBU_OaOF9oY52wBPAbeRcWLtEYZ9IEeEnyULtKqhFVAkNef78noZXyGO1gArN_4I1w9LI72-ai-wBILinNdrG5M8gggUMYozN9JFHXGuMykD5xwiFGoRR5pxPZH-irDicg3AebQ561hg9xCl-HxPyj4f7hQ`
+
 # Other platforms
 Integration with other platforms has not been tested yet. Please share your experience in our Discord channel.
