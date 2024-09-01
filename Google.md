@@ -90,8 +90,6 @@ The asset provides Google sign-in with OAuth 2.0 for Android, iOS, Windows, macO
 | TryResume | Refer to code | This can be called on app startup to continue OAuth. In some scenarios, the app may be terminated while the user performs sign-in on Google website. |
 | SignInAsync | | Async version of SignIn. |
 | GetTokenResponseAsync | | Async version of GetTokenResponse. |
-| GetAccessTokenAsync | | Returns Access Token asynchronously. |
-| GetIdTokenAsync | | Returns Id Token asynchronously. |
 | GetAuthorizationCodeAsync | | Returns Authorization Code asynchronously. |
 
 ### Best practices
