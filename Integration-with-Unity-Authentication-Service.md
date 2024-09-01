@@ -11,7 +11,7 @@ Visit [Tutorials > Google](https://docs.unity.com/ugs/en-us/manual/authenticatio
 
 ### Code example
 ```csharp
-var idToken = (await GoogleAuth.GetTokenResponseAsync()).IdToken;;
+var idToken = (await GoogleAuth.GetTokenResponseAsync()).IdToken;
 
 await Unity.Services.Core.UnityServices.InitializeAsync();
 
