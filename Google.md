@@ -79,6 +79,21 @@ The asset provides Google sign-in with OAuth 2.0 for Android, iOS, Windows, macO
 5) Build and test
 6) Write a review on the Asset Store :)
 
+### API reference if GoogleAuth class
+| Method | Arguments | Description |
+| :--- | :--- | :--- |
+| GoogleAuth | GoogleAuthSettings settings = null | Constructor that accepts and instance of GoogleAuthSettings. If NULL is passed, it will load default settings from Resources (GoogleAuthSettings scriptable object) |
+| SignIn | Action<bool, string, UserInfo> callback, bool caching = true | Performs sign-in and returns an instance of UserInfo with `callback`. If `caching` is TRUE, it will return the previously saved User Info. |
+| SignOut | bool revokeAccessToken = false | Performs sign-out. Can revoke Access Token if requested. |
+| GetTokenResponse | Action<bool, string, TokenResponse> callback | Returns an instance of Token Response which contains Access Token and other related information (expiration, type and other). It may also contain Id Token (JWT), if requested, which contains information about the user. |
+| GetAuthorizationCode | Action<bool, string, string> callback | Returns Authorization Code. It can be exchanged for Access Token later (on your backend, for example). |
+| TryResume | Refer to code | This can be called on app startup to continue OAuth. In some scenarios, the app may be terminated while the user performs sign-in on Google website. |
+| SignInAsync | | Async version of SignIn. |
+| GetTokenResponseAsync | | Async version of GetTokenResponse. |
+| GetAccessTokenAsync | | Returns Access Token asynchronously. |
+| GetIdTokenAsync | | Returns Id Token asynchronously. |
+| GetAuthorizationCodeAsync | | Returns Authorization Code asynchronously. |
+
 ### Best practices
 * Call `GoogleAuth.SignIn` with `caching: true` to return cached `UserInfo`
 * Call `GoogleAuth.SignIn` with `caching: false` to request `UserInfo` from Google
