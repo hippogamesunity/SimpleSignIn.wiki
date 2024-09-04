@@ -66,8 +66,8 @@ The asset provides [Sign in with Apple] using OAuth 2.0 for Android, iOS, Window
 ### Usage
 1) Check our `Example` scene and C# code of `Example.cs`
 2) Create an instance of `AppleAuth`
-3) Call `AppleAuth.SignIn` or `AppleAuth.GetAccessToken`
-4) Create `OnSignIn` or `OnGetAccessToken` callbacks
+3) Call `AppleAuth.SignIn` or `AppleAuth.GetTokenResponse`
+4) Create `OnSignIn` or `OnGetTokenResponse` callbacks
 5) Build and test
 6) Write a review on the Asset Store :)
 
@@ -84,7 +84,7 @@ The asset provides [Sign in with Apple] using OAuth 2.0 for Android, iOS, Window
 
 ### Best practices
 * Call `AppleAuth.SignIn` with `caching: true` to return cached `UserInfo`.
-* Call `AppleAuth.GetAccessToken` instead of `AppleAuth.SignIn` if you need an access token only (and don't need `UserInfo`).
+* Call `AppleAuth.GetTokenResponse` instead of `AppleAuth.SignIn` if you need an access token or an ID token only (and don't need `UserInfo`).
 * You can use `AppleAuth.SavedAuth` to get `TokenResponse` or `UserInfo` (don't forget to check all values for null).
 * Disable debug logs for production by setting `AppleAuth.DebugLog = false`.
 * Check [Manual cancellation](https://github.com/hippogamesunity/SimpleSignIn/wiki/Manual-cancellation) if needed.
