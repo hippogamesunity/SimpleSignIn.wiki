@@ -74,8 +74,8 @@ The asset provides Google sign-in with OAuth 2.0 for Android, iOS, Windows, macO
 ### Usage
 1) Check our `Example` scene and C# code of `Example.cs`
 2) Create an instance of `GoogleAuth`
-3) Call `GoogleAuth.SignIn` or `GoogleAuth.GetAccessToken`
-4) Create `OnSignIn` or `OnGetAccessToken` callbacks
+3) Call `GoogleAuth.SignIn` or `GoogleAuth.GetTokenResponse`
+4) Create `OnSignIn` or `OnGetTokenResponse` callbacks
 5) Build and test
 6) Write a review on the Asset Store :)
 
@@ -95,7 +95,7 @@ The asset provides Google sign-in with OAuth 2.0 for Android, iOS, Windows, macO
 ### Best practices
 * Call `GoogleAuth.SignIn` with `caching: true` to return cached `UserInfo`
 * Call `GoogleAuth.SignIn` with `caching: false` to request `UserInfo` from Google
-* Call `GoogleAuth.GetAccessToken` instead of `GoogleAuth.SignIn` if you need an access token only (and don't need `UserInfo`)
+* Call `GoogleAuth.GetTokenResponse` instead of `GoogleAuth.SignIn` if you need an access token or an ID token only (and don't need `UserInfo`)
 * You can use `GoogleAuth.SavedAuth` to get `TokenResponse` or `UserInfo` (don't forget to check all values for null)
 * Call `GoogleAuth.SignOut` when 'Sign out` button is pressed (optional)
 * Disable debug logs for production by setting `GoogleAuth.DebugLog = false`
