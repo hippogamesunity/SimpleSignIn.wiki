@@ -7,6 +7,7 @@ The asset provides [Sign in with Apple] using OAuth 2.0 for Android, iOS, Window
 * No impact to build size
 * Get access tokens for integration with other Apple services
 * More security for client-server apps (get an access token on a client, get all user data on a server to avoid **tampering**)
+* Apple Id Token (JWT) validation
 * [SFSafariViewController](https://developer.apple.com/documentation/safariservices/sfsafariviewcontroller) is used on iOS (required by App Store review)
 * Deep linking for Windows (UNITY_STANDALONE_WIN)
 
