@@ -2,6 +2,8 @@
 I'm not a developer of **Unity Authentication Service** and can't provide support for it. Please consider this article as some experience share.
 Before you start, please refer to [Unity Player Accounts](https://docs.unity.com/ugs/en-us/manual/authentication/manual/unity-player-accounts).
 
+I recommended swithing to [Play ID](https://github.com/hippogamesunity/PlayID/wiki/Integration-with-Unity-Authentication-Service) as it has better support for Unity Authentication.
+
 # Google
 Visit [Tutorials > Google](https://docs.unity.com/ugs/en-us/manual/authentication/manual/platform-signin-google). We can use `AuthenticationService.Instance.SignInWithGoogleAsync` which accepts Id Token (JWT). Id Token is an encoded (RS256) string that contains all requested information about the user and is signed with a digital signature.
 1. Open Package Manager and import `Authentication` package (import Samples as well).
