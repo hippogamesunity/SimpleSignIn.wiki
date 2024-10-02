@@ -1,5 +1,5 @@
 # DISCLAIMER
-I'm not a developer of **Unity Authentication Service** and can't provide support for it. Please consider this article as some experience share.
+I'm not a developer of **Unity Authentication Service** and can't provide support for it. Please consider this article as some experience sharing.
 Before you start, please refer to [Unity Player Accounts](https://docs.unity.com/ugs/en-us/manual/authentication/manual/unity-player-accounts).
 
 I recommend swithing to [Play ID](https://github.com/hippogamesunity/PlayID/wiki/Integration-with-Unity-Authentication-Service) as it has better support for Unity Authentication.
