@@ -18,7 +18,7 @@ The asset provides [Sign in with Discord] using OAuth 2.0 for Android, iOS, Wind
 - Users perform sign-in using their login and password
 - Discord `Authorization Endpoint` redirects users to `Redirect URI` (which is `Authorization Middleware`) and provides an authorization `code`
 - `Authorization Middleware` transmits `code` to your app (using deep linking when possible)
-- The app exchanges `code` for `access token` and request user info with it
+- The app exchanges `code` for `access token` and requests user info with it
 
 ### Preconditions
 * For **Android, iOS, macOS, Windows and UWP** (platforms that support deep linking): **COME UP WITH** your `Custom URI scheme` (or `Protocol`). It MUST contain the period symbol `.` and small alphanumeric symbols only (no spaces, no undercores). In my example it is `simple.oauth`, but it can be ` jelly.bean` (**note** that `Custom URI scheme` is not the same as your actual package name or bundle id).
