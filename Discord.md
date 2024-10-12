@@ -70,7 +70,7 @@ The asset provides [Sign in with Discord] using OAuth 2.0 for Android, iOS, Wind
 * Check [Manual cancellation](https://github.com/hippogamesunity/SimpleSignIn/wiki/Manual-cancellation) if needed.
 
 ### Security concerns
-* Please refer to [User data disclosure](https://github.com/hippogamesunity/SimpleSignIn/wiki#user-data-disclosure)
+* Please refer to [User data disclosure](https://github.com/hippogamesunity/SimpleSignIn/wiki#user-data-disclosure).
 * It's recommended to deploy your own trusted `Authorization Middleware` to handle sensitive data. Please refer to [Authorization Middleware](https://github.com/hippogamesunity/SimpleSignIn/wiki/Authorization-Middleware) article.
 * We have to store `Secret Key` inside the client app. If it's important for you, you can migrate all C# code to your ASP.NET backend.
 
