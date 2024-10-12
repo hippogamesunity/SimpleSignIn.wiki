@@ -78,7 +78,7 @@ The asset provides [Sign in with Apple] using OAuth 2.0 for Android, iOS, Window
 | SignIn | Action<bool, string, UserInfo> callback, bool caching = true | Performs sign-in and returns an instance of UserInfo with `callback`. If `caching` is True, it will return the previously saved UserInfo. |
 | SignOut | bool revokeAccessToken = false | Performs sign-out. Can revoke Access Token if requested. |
 | GetTokenResponse | Action<bool, string, TokenResponse> callback | Returns an instance of TokenResponse which contains AccessToken and other related information (expiration, type and other). It may also contain IdToken (JWT), if requested with `openid` scope, which contains information about the user. |
-| TryResume | Refer to code | This can be called on app startup to continue OAuth. In some scenarios, the app may be terminated while the user performs sign-in on Google website. |
+| TryResume | Refer to code | This can be called on app startup to continue OAuth. In some scenarios, the app may be terminated while the user performs sign-in on Apple ID website. |
 | SignInAsync | | Async version of SignIn. |
 | GetTokenResponseAsync | | Async version of GetTokenResponse. |
 
