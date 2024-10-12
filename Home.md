@@ -8,6 +8,7 @@
 * [Simple Telegram Sign-In](https://github.com/hippogamesunity/SimpleSignIn/wiki/Telegram)
 * [Simple Microsoft Sign-In](https://github.com/hippogamesunity/SimpleSignIn/wiki/Microsoft)
 * [Simple TikTok Sign-In](https://github.com/hippogamesunity/SimpleSignIn/wiki/TikTok)
+* [Simple Discord Sign-In](https://github.com/hippogamesunity/SimpleSignIn/wiki/Discord)
 
 ### User data disclosure
 | Data / Platform | Google | Apple | Facebook | X (Twitter) | Telegram | Microsoft | TikTok | Discord | VK |
