@@ -16,7 +16,7 @@ The asset provides [Sign in with Discord] using OAuth 2.0 for Android, iOS, Wind
 ### Understanding how it works
 - Your app navigates users to Discord `Authorization Endpoint` in a web browser
 - Users perform sign-in using their login and password
-- Discord `Authorization Endpoint` redirects users to `Return URL` (which is `Authorization Middleware`) and provides an authorization `code`
+- Discord `Authorization Endpoint` redirects users to `Redirect URI` (which is `Authorization Middleware`) and provides an authorization `code`
 - `Authorization Middleware` transmits `code` to your app (using deep linking when possible)
 - The app exchanges `code` for `access token` and request user info with it
 
