@@ -40,7 +40,7 @@ The asset provides [Sign in with Apple] using OAuth 2.0 for Android, iOS, Window
 4) Select your app and enable `Sign In with Apple` in `Capabilities` (configure if needed)
 5) Return to `Certificates, Identifiers & Profiles` and press `Register a new identifier`
 6) Select `Services IDs` and press `Continue`
-7) Fill `Description` and `Identifier` and press `Register`
+7) Fill `Description` and `Identifier` and press `Register` (`Identifier` may be the same as `Custom URI scheme`, but not necessarily)
 8) Return to `Certificates, Identifiers & Profiles` and select your service identifier
 9) Enable `Sign In with Apple` and press `Configure`
 10) Select `Primary App ID`, add `hippogames.dev` to `Domains and Subdomains`, add `https://hippogames.dev/api/oauth/apple_redirect` to `Return URLs` (later you can replace it with your website)
@@ -51,7 +51,7 @@ The asset provides [Sign in with Apple] using OAuth 2.0 for Android, iOS, Window
 15) Copy `Key ID` (10 digits)
 16) Copy `Team ID` at the top right (10 digits)
 17) Return to Unity and configure `Resources/AppleAuthSettings.asset`
-	- set `Client ID` which is `Identifier` from Step 7
+	- set `Client ID` which is `Identifier` from Step 7 (note that `Client ID` is `Services ID`, not `App ID`)
 	- set `Team ID` from Step 16
 	- set `Private Key Id` from Step 15
 	- set `Private Key` (copy entire content of the p8 file downloaded in Step 14) 
@@ -60,7 +60,7 @@ The asset provides [Sign in with Apple] using OAuth 2.0 for Android, iOS, Window
 
 ### Checklist
 - [x] `Custom URI scheme` is picked, and it has a different value than `simple.oauth`
-- [x] `Custom URI scheme` is set in 3 places: [1] Apple service ID (`Return URLs`), [2] Resources/AppleAuthSettings.asset, [3] your application manifest (AndroidManifest.xml for Android, `Supported URL schemes` for iOS, `Protocol` for UWP)
+- [x] `Custom URI scheme` is set in 2 places: [1] Resources/AppleAuthSettings.asset, [3] your application manifest (AndroidManifest.xml for Android, `Supported URL schemes` for iOS, `Protocol` for UWP)
 - [x] `Resources/AppleAuthSettings.asset` contains valid settings different from that come with the asset
 
 ### Usage
