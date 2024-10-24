@@ -35,9 +35,9 @@ The asset provides [Sign in with Apple] using OAuth 2.0 for Android, iOS, Window
 
 ### Setup steps
 1) Visit [App Store Connect](https://appstoreconnect.apple.com/), create a new account if needed
-2) Create a new app if needed, or use an existing app (currently sign-in works for unpublished apps)
+2) Create a new app if needed, or use an existing app (currently sign-in works for unpublished apps, in fact you can even skip creating a new app)
 3) Visit [Apple Developer > Certificates, Identifiers & Profiles](https://developer.apple.com/account/resources/identifiers/list)
-4) Select your app and enable `Sign In with Apple` in `Capabilities` (configure if needed)
+4) Select your app in `App IDs` and enable and configure `Sign In with Apple` in `Capabilities` (you should create a new `App ID` if you didn't create a new app in Step 2)
 5) Return to `Certificates, Identifiers & Profiles` and press `Register a new identifier`
 6) Select `Services IDs` and press `Continue`
 7) Fill `Description` and `Identifier` and press `Register` (`Identifier` may be the same as `Custom URI scheme`, but not necessarily)
