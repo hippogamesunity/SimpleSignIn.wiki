@@ -43,7 +43,7 @@ The asset provides [Sign in with Apple] using OAuth 2.0 for Android, iOS, Window
 7) Fill `Description` and `Identifier` and press `Register` (`Identifier` may be the same as `Custom URI scheme`, but not necessarily)
 8) Return to `Certificates, Identifiers & Profiles` and select your service identifier
 9) Enable `Sign In with Apple` and press `Configure`
-10) Select `Primary App ID`, add `hippogames.dev` to `Domains and Subdomains`, add `https://hippogames.dev/api/oauth/apple_redirect` to `Return URLs` (later you can replace it with your website)
+10) Select `Primary App ID`, add `hippogames.dev` to `Domains and Subdomains`, add `https://hippogames.dev/api/oauth/apple_redirect` to `Return URLs` (later you can replace it with your website, please refer to [Authorization-Middleware](https://github.com/hippogamesunity/SimpleSignIn/wiki/Authorization-Middleware))
 11) Save changes
 12) Return to `Certificates, Identifiers & Profiles` and select the `Keys` section
 13) Perform `Register a New Key` with `Sign in with Apple` enabled and configured
