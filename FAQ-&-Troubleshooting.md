@@ -28,7 +28,7 @@ Safari is relatively more strict when compared to Chrome or Firefox, in terms of
 * For security reasons Google allows OAuth in trusted browsers only. Requests from embedded browsers (web views) and emulators may be blocked;
 
 ### How can I get a server auth code to be used with Unity Authentication, PlayFab and other services?
-* Unfortunately, you can NOT do this with my asset that uses public API. A client app can NOT request an auth code for another client ID. The Google Sign-in SDK and GPGS both supports this, but use an undocumented, non OAuth2 standard mechanism to retrieve a code for both the client and server simultaneously ([more info](https://developers.google.com/identity/sign-in/android/offline-access)).
+* Unfortunately, you can NOT do this with my asset that uses public API. A client app can NOT request an auth code for another client ID. The Google Sign-in SDK and GPGS both supports this, but they use an undocumented, non OAuth2 standard mechanism to retrieve a code for both the client and server simultaneously ([more info](https://developers.google.com/identity/sign-in/android/offline-access)).
 
 # Facebook
 ### URL Blocked
