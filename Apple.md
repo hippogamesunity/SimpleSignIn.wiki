@@ -75,7 +75,7 @@ The asset provides [Sign in with Apple] using OAuth 2.0 for Android, iOS, Window
 | Method | Arguments | Description |
 | :--- | :--- | :--- |
 | AppleAuth (constructor) | AppleAuthSettings settings = null | A constructor that accepts an instance of AppleAuthSettings. If Null is passed, it will load default settings from Resources (AppleAuthSettings scriptable object). |
-| SignIn | Action<bool, string, UserInfo> callback, bool caching = true | Performs sign-in and returns an instance of UserInfo with `callback`. If `caching` is True, it will return the previously saved UserInfo. |
+| SignIn | Action<bool, string, UserInfo> callback, bool caching = true, string nonce = null | Performs sign-in and returns an instance of UserInfo with `callback`. If `caching` is True, it will return the previously saved UserInfo. If `nonce` is provided, it will be hashed (SHA256), URL encoded and passed to Apple in the authorization request (otherwise, a random value will be generated). |
 | SignOut | bool revokeAccessToken = false | Performs sign-out. Can revoke Access Token if requested. |
 | GetTokenResponse | Action<bool, string, TokenResponse> callback | Returns an instance of TokenResponse which contains AccessToken and other related information (expiration, type and other). It may also contain IdToken (JWT), if requested with `openid` scope, which contains information about the user. |
 | TryResume | Refer to code | This can be called on app startup to continue OAuth. In some scenarios, the app may be terminated while the user performs sign-in on Apple ID website. |
