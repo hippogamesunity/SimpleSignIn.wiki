@@ -125,6 +125,9 @@ The asset provides Google sign-in with OAuth 2.0 for Android, iOS, Windows, macO
 ### Known issues
 * Please visit [Common issues](https://github.com/hippogamesunity/SimpleSignIn/wiki/Common-issues) section
 
+### Supported browsers
+* Please visit [Supported browsers](https://github.com/hippogamesunity/SimpleSignIn/wiki/Supported-browsers) section
+
 ### Try in real apps
 * [Android](https://play.google.com/store/apps/details?id=com.PixelStudio)
 * [iOS](https://apps.apple.com/app/id1404203859)
