@@ -106,6 +106,9 @@ The asset provides [Sign in with Apple] using OAuth 2.0 for Android, iOS, Window
 * Validating `id_token` signature is not implemented yet. `BouncyCastle.Crypto.dll` can be used for this.
 * When exchanging an auth code, it's important to have valid system time on client's device, otherwise you will get `invalid_client` error.
 
+### Supported browsers
+* Please visit [Supported browsers](https://github.com/hippogamesunity/SimpleSignIn/wiki/Supported-browsers) section
+
 ### Support
 * [Discord](https://discord.gg/4ht2AhW)
 
