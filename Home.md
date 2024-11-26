@@ -21,10 +21,3 @@
 | ID Token (JWT) | ⬤ | ⬤ | ⬤ |  |  | ⬤ |  |  |  |
 
 ◍ - extra scopes need to be added to receive `username` (refer to platform API docs)
-
-### Tested in the following browsers (Google Play)
-* Chrome
-* Firefox
-* Opera
-* Samsung's Internet
-* Naver Whale Browser 
