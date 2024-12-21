@@ -20,6 +20,9 @@ In Unity, make sure that `Plugins/iOS/SafariViewController.mm` exists. Select it
 ### [WebGL/Safari] Nothing happens when I click [Sign In] (the OAuth screen not showing up)
 Safari is relatively more strict when compared to Chrome or Firefox, in terms of handling browser permissions. And then there’s limitations of Application.OpenURL API for WebGL. You can allow popups from Safari settings (opening new tabs is considered as popups). Unfortunately, there is nothing we can do on Unity side, except warning users about using Safari.
 
+### The name 'Registry' does not exist in the current context
+Switch `API Compatibility Level` to `.Net Framework` in Player Settings.
+
 # Google
 ### Google shows errors in the sign in window
 * Check OAuth client ID that you've created in Google Cloud;
