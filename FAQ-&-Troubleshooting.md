@@ -33,6 +33,9 @@ Switch `API Compatibility Level` to `.Net Framework` in Player Settings.
 ### How can I get a server auth code to be used with Unity Authentication, PlayFab and other services?
 * Unfortunately, you can NOT do this with my asset that uses public API. A client app can NOT request an auth code for another client ID. The Google Sign-in SDK and GPGS both supports this, but they use an undocumented, non OAuth2 standard mechanism to retrieve a code for both the client and server simultaneously ([more info](https://developers.google.com/identity/sign-in/android/offline-access)).
 
+### Do I need to update API calls when asked by Unity?
+Yes! As our asset keeps compatibility with old Unity versions, some API calls may be obsolete in new Unity versions. Unity will update all call automatically when importing the asset.
+
 # Facebook
 ### URL Blocked
 * At first, make sure you've added a correct URL to `Facebook Login > Settings > Valid OAuth Redirect URIs`. If you run inside the Editor, then the callback to "localhost" is being used. It's allowed only for apps that have `App Mode: Development`. The demo scene will not work inside the Editor is your app is set to `App Mode: Life`. If you still get the error, please check the asset with default settings (create a new project and make fresh assert install), it should work both inside the Editor and for builds for any platform.
