@@ -23,6 +23,9 @@ Safari is relatively more strict when compared to Chrome or Firefox, in terms of
 ### The name 'Registry' does not exist in the current context
 Switch `API Compatibility Level` to `.Net Framework` in Player Settings.
 
+### An email app is opened in Samsung Internet browser when signing in with Google
+This may happen when the user clicks email texts when selecting an account. Unfortunately, we can't affect this unwanted behaviour of Samsung Internet.
+
 # Google
 ### Google shows errors in the sign in window
 * Check OAuth client ID that you've created in Google Cloud;
