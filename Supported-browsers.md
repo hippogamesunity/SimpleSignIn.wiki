@@ -3,7 +3,7 @@
 * Safari
 * Firefox
 * Opera
-* Samsung's Internet
+* Samsung's Internet (check Known Issues section)
 * Naver Whale Browser
 
 ### Tested on the following platforms
