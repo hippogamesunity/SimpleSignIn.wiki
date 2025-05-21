@@ -7,6 +7,9 @@
 5) If it works, find a difference in setup with your main project;
 6) If it doesn't work, contact me on Discord;
 
+### Personal assistance to setup your app
+- I'm available for online help and troubleshooting for $200/h (VISA banking transfers only). Please email to `hippogamesunity@gmail.com`.
+
 ### The app is not resumed/launched after I perform sign in on Android
 * Check custom URI scheme in AndroidManifest.xml;
 * Some web browsers may block deep links by default (like Samsung Browser). We guaranty support for Google Chrome, Safari and Firefox;
