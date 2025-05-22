@@ -39,7 +39,7 @@ The asset provides TikTok sign-in with OAuth 2.0 for Android, iOS, Windows, macO
 * For **Windows (Standalone), Universal Windows Platform (UWP) and macOS (OSX)**:
 	- TikTok doesn't support deep links for these platforms (even if they support deep linking)
 	- `Desktop` app type should be used by design (with Loopback flow)
-	- As a last resort, my asset provides a [workaround](https://github.com/hippogamesunity/SimpleSignIn/wiki/TikTok#deep-linking-workaround-for-windows-uwp-and-macos) for these platforms to enable deep linking (Android or iOS behaviour simulation will be used)
+	- As a workaround, we can use `Web` app type and Authorization Middleware to activate your app with deep linking.
 
 ### Preconditions
 * For **Android, iOS, macOS, Windows and UWP** (platforms that support deep linking): **COME UP WITH** your `Custom URI scheme` (or `Protocol`). In my example it is `simple.oauth`, but it can be ` jelly.bean` or `myapp` (**note** that `Custom URI scheme` is not the same as your actual package name or bundle id). For UWP, it MUST contain the period symbol `.` and small alphanumeric symbols only (no spaces, no undercores).
@@ -112,7 +112,9 @@ The asset provides TikTok sign-in with OAuth 2.0 for Android, iOS, Windows, macO
 
 ### Known issues
 * Please visit [Common issues](https://github.com/hippogamesunity/SimpleSignIn/wiki/Common-issues) section
-* TikTok does not suppord [Deep Links](https://developer.android.com/training/app-links#deep-links) anymore (they use [Android App Links](https://developer.android.com/training/app-links#android-app-links) and [iOS Universal Link](https://developer.apple.com/ios/universal-links/). To avoid complicated setup, the asset uses [Authorization Middleware](https://github.com/hippogamesunity/SimpleSignIn/wiki/Authorization-Middleware) that receives oauth codes from TikTok and then activates your app with deep linking.
+* TikTok no longer supports [Deep Links](https://developer.android.com/training/app-links#deep-links) (they now use [Android App Links](https://developer.android.com/training/app-links#android-app-links) and [iOS Universal Link](https://developer.apple.com/ios/universal-links/), so you may see the following error: `Redirect Uri: Enter a valid Android redirect uri beginning with https://`. There are 2 solutions:
+	- Easy: to avoid complicated setup, the asset may use `Web` app type for Android and iOS and [Authorization Middleware](https://github.com/hippogamesunity/SimpleSignIn/wiki/Authorization-Middleware) that receives oauth codes from TikTok and then activates your app with deep linking. The main issue that there may be problems with app review. Select in `Flow For Android / iOS = Authorization Middleware` in `TikTokAuthSettings`.
+	- Complicated: enable `Android` and `iOS` app types, fill all required fields and then setup [Android App Links](https://developer.android.com/training/app-links#android-app-links) and [iOS Universal Link](https://developer.apple.com/ios/universal-links/). This is the most complicated part and you'll need your own domain for this. For Android, you'll also need to modify AndroidManifest (set `android:scheme="https"` and `android:host="yourdomain.com"`). Select in `Flow For Android / iOS = Android / iOS` in `TikTokAuthSettings`.
 
 ### OAuth flow setup for Windows, UWP and macOS
 * You can switch Loopback / Authorization Middleware in `TikTokAuthSettings`.
