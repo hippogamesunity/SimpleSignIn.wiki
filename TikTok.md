@@ -55,25 +55,21 @@ The asset provides TikTok sign-in with OAuth 2.0 for Android, iOS, Windows, macO
 2) Create a new app and fill app details required
 3) Switch to `Sandbox` to test sign-in without completing app review
 4) Copy `Client key` and `Client secret`
-5) Go to `Platforms` section and enable platforms that you may need (Web, Desktop, Android, iOS)
+5) Go to `Platforms` section and enable the following `Platforms`: Web, Desktop (**DO NOT ENABLE** Android and iOS)
 	- fill all information required (most fields can be set to `0` for Sandbox)
 	- for Web/Desktop: fill `Web/Desktop URL` (can be `0` for Sandbox)
-	- for Android: fill `Android package name` (required), `Google Play Store URL`, `App signature` and `Signing certificate fingerprints` (you can fill with zeros the last 3 fields for Sandbox)
-	- for iOS: fill `Bundle ID` (required) and App Store URL (can be `0` for Sandbox)
-6) Go to `Products`, enable `Login Kit` and fill `Redirect URI`
-	- for Web: `https://hippogames.dev/api/oauth/redirect` (you can deploy your own middleware later)
-	- for Desktop: `http://localhost:*/`
-	- for Android and iOS: `[CUSTOM_URI_SCHEME]://oauth2/tiktok` (refer to Preconditions), for example: `myapp://oauth2/tiktok`
+	- add `Login Kit` to `Products`
+	- set Redirect URI for Web: `https://hippogames.dev/api/oauth/redirect` (you can deploy your own [Authorization Middleware](https://github.com/hippogamesunity/SimpleSignIn/wiki/Authorization-Middleware) later)
+	- set Redirect URI for Desktop: `http://localhost:*/`
+	- AGAIN: Android and iOS should be unchecked even if you build for these platforms
 7) Go to `Scopes` and add extra scopes (optionally)
-8) Go to `Sandbox settings`	and add your account (you can add multiple accounts)
+8) Go to `Sandbox settings` and add your account (you can add multiple accounts)
 	- Note: Sandbox will work for these accounts only
 9) Return to Unity, select `SimpleSignIn/TikTok/Resources/TikTokAuthSettings`
 	- set `Client Key` and `Client Secret` (refer to step 4)
 	- set `Custom Uri Scheme` (refer to Preconditions)	
 	- set `Access Scopes` (should be the same as in app configuration)
 	- set `User Fields` (they should be covered by your access scopes)
-	- for Android: set `Android Sha256 Fingerprint`  (refer to step 5, it should be exactly the same as in app configuration)
-	- set `Package Name` (should be the same as your bundle ID).
  
 ### Checklist
 - [x] `Custom URI scheme` is picked, and it has a different value than `simple.oauth`
@@ -116,13 +112,10 @@ The asset provides TikTok sign-in with OAuth 2.0 for Android, iOS, Windows, macO
 
 ### Known issues
 * Please visit [Common issues](https://github.com/hippogamesunity/SimpleSignIn/wiki/Common-issues) section
+* TikTok does not suppord [Deep Links](https://developer.android.com/training/app-links#deep-links) anymore (they use [Android App Links](https://developer.android.com/training/app-links#android-app-links) and [iOS Universal Link](https://developer.apple.com/ios/universal-links/). To avoid complicated setup, the asset uses [Authorization Middleware](https://github.com/hippogamesunity/SimpleSignIn/wiki/Authorization-Middleware) that receives oauth codes from TikTok and then activates your app with deep linking.
 
-### Deep linking workaround for Windows, UWP and macOS
-By design, you should use `Desktop` app configuration and Loopback flow. But there are 2 disadvantages:
-1) Users are not redirected to the app automatically (they see the message `Now you can return to the app` defined in `Resources\StandaloneTemplate`)
-2) For UWP, you will not pass app review with `InternetClientServer` capability (required to listen to `http://localhost` in Loopback flow)
-
-But there is a trick when the app will introduce itself to TikTok as an Android (or iOS) app when building authorization URL (`device_platform=android` or `device_platform=iphone`). To enable this feature, go to `TikTokAuthSettings` and set `Deep linking workarounds`. Please note, that you will need a real Android (or iOS) app configured and reviewed.
+### OAuth flow setup for Windows, UWP and macOS
+* You can switch Loopback / Authorization Middleware in `TikTokAuthSettings`.
 
 ### Support
 * [FAQ & Troubleshooting](https://github.com/hippogamesunity/SimpleSignIn/wiki/FAQ-&-Troubleshooting)
