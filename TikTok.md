@@ -62,7 +62,7 @@ The asset provides TikTok sign-in with OAuth 2.0 for Android, iOS, Windows, macO
 	- for iOS: fill `Bundle ID` (required) and App Store URL (can be `0` for Sandbox)
 6) Go to `Products`, enable `Login Kit` and fill `Redirect URI`
 	- for Web: `https://hippogames.dev/api/oauth/redirect` (you can deploy your own middleware later)
-	- for Desktop: `http://localhost:*`
+	- for Desktop: `http://localhost:*/`
 	- for Android and iOS: `[CUSTOM_URI_SCHEME]://oauth2/tiktok` (refer to Preconditions), for example: `myapp://oauth2/tiktok`
 7) Go to `Scopes` and add extra scopes (optionally)
 8) Go to `Sandbox settings`	and add your account (you can add multiple accounts)
