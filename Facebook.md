@@ -2,7 +2,7 @@
 The asset provides Facebook sign-in with OAuth 2.0 for Android, iOS, Windows, Mac, Universal Windows Platform (UWP) and WebGL apps made with Unity. You can also get access tokens to make REST API calls to other Facebook services.
 
 ### Warning
-Starting May 5,2023, all apps making new requests for Advanced Access, including for email and public profile, will require Business Verification ([stackoverflow](https://stackoverflow.com/questions/68567360/how-to-resolve-facebook-login-is-currently-unavailable-for-this-app-since-we-ar)).
+Starting May 5, 2023, all apps making new requests for Advanced Access, including for email and public profile, will require Business Verification ([stackoverflow](https://stackoverflow.com/questions/68567360/how-to-resolve-facebook-login-is-currently-unavailable-for-this-app-since-we-ar)).
 
 ### Benefits
 * Cross-platform user auth for cross-platform games and apps
