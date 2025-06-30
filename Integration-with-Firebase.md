@@ -6,5 +6,22 @@ As Firebase requires that `nonce` should be hashed with SHA256 for further JWT v
 
 More info: https://firebase.google.com/docs/auth/ios/apple
 
-# Google and other platforms
+# Google
+1. Open your project in Firebase Console
+2. Navigate to **Authentication**
+3. Go to **Sign-in method**
+4. Select **Google** from Sign-in providers (if not available, click "Add new provider" and add Google)
+5. Under "Safelist client IDs from external projects (optional)", add the client ID you created
+
+```
+var googleAuth = new GoogleAuth();
+var tokenResponse = await googleAuth.GetTokenResponseAsync();
+var credential = GoogleAuthProvider.GetCredential(tokenResponse.IdToken, tokenResponse.AccessToken);
+
+// Usage example:
+// FirebaseAuth.SignInAndRetrieveDataWithCredentialAsync(credential);
+// FirebaseUser.LinkWithCredentialAsync(credential);
+```
+
+# Other platforms
 Please share your experience in our Discord channel.
