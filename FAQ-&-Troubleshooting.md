@@ -45,6 +45,8 @@ This may happen when the user clicks email texts when selecting an account. Unfo
 # Facebook
 ### URL Blocked
 * At first, make sure you've added a correct URL to `Facebook Login > Settings > Valid OAuth Redirect URIs`. If you run inside the Editor, then the callback to "localhost" is being used. It's allowed only for apps that have `App Mode: Development`. The demo scene will not work inside the Editor is your app is set to `App Mode: Life`. If you still get the error, please check the asset with default settings (create a new project and make fresh assert install), it should work both inside the Editor and for builds for any platform.
+### Facebook Login is currently unavailable for this app
+* All apps making requests for Advanced Access, including for email and public profile, require Business Verification ([stackoverflow](https://stackoverflow.com/questions/68567360/how-to-resolve-facebook-login-is-currently-unavailable-for-this-app-since-we-ar)).
 
 # TikTok
 ### How to get [App signature] and [Signing certificate fingerprints] for Android?
