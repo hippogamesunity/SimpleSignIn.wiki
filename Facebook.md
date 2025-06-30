@@ -105,6 +105,7 @@ The asset provides Facebook sign-in with OAuth 2.0 for Android, iOS, Windows, Ma
 ### Known issues
 * Please visit [Common issues](https://github.com/hippogamesunity/SimpleSignIn/wiki/Common-issues) section
 * Facebook Limited Login is not supported (different endpoints)
+* Facebook Login is currently unavailable for this app [stackoverflow](https://stackoverflow.com/questions/68912768/feature-unavailable-facebook-login-is-currently-unavailable-for-this-app-since)
 * When Facebook requests a one-time code (sent by email), it does not redirect the user to `Redirect URI`, instead it shows the main user page (unfortunately, there is no way to fix this behaviour, and the only workaround is running the oauth flow again)
 
 ### Support
