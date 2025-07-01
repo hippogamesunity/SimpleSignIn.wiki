@@ -15,7 +15,7 @@ More info: https://firebase.google.com/docs/auth/ios/apple
 ```
 var appleAuth = new AppleAuth();
 var nonce = Guid.NewGuid().ToString("N");
-var tokenResponse = await appleAuth .GetTokenResponseAsync(nonce);
+var tokenResponse = await appleAuth.GetTokenResponseAsync(nonce);
 var credential = OAuthProvider.GetCredential("apple.com", tokenResponse.IdToken, nonce, tokenResponse.AccessToken);
 
 // Usage example:
