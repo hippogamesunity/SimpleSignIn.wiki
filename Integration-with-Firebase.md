@@ -6,6 +6,23 @@ As Firebase requires that `nonce` should be hashed with SHA256 for further JWT v
 
 More info: https://firebase.google.com/docs/auth/ios/apple
 
+1. Open your project in Firebase Console
+2. Navigate to **Authentication**
+3. Go to **Sign-in method**
+4. Select **Apple** from Sign-in providers (if not available, click "Add new provider" and add Apple)
+5. Specify the [Identifier of the Services ID you created](https://developer.apple.com/account/resources/identifiers/list/serviceId) in the Services ID.
+
+```
+var appleAuth = new AppleAuth();
+var nonce = Guid.NewGuid().ToString("N");
+var tokenResponse = await appleAuth .GetTokenResponseAsync(nonce);
+var credential = OAuthProvider.GetCredential("apple.com", tokenResponse.IdToken, nonce, tokenResponse.AccessToken);
+
+// Usage example:
+// FirebaseAuth.SignInAndRetrieveDataWithCredentialAsync(credential);
+// FirebaseUser.LinkWithCredentialAsync(credential);
+```
+
 # Google
 1. Open your project in Firebase Console
 2. Navigate to **Authentication**
