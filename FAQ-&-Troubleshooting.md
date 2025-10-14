@@ -26,6 +26,9 @@ Safari is relatively more strict when compared to Chrome or Firefox, in terms of
 ### The name 'Registry' does not exist in the current context
 Switch `API Compatibility Level` to `.Net Framework` in Player Settings.
 
+### DeploymentOperationFailedException: No activity in the manifest with action MAIN and category LAUNCHER.
+Unity 6 introduces changes like [UnityPlayerGameActivity](https://docs.unity3d.com/Manual/android-application-entries-set.html) as the default activity entry point. You can switch back to Activity or update AnroidManifest.xml (replace `com.unity3d.player.UnityPlayerActivity` with `com.unity3d.player.UnityPlayerGameActivity`).
+
 # Google
 ### Google shows errors in the sign in window
 * Check OAuth client ID that you've created in Google Cloud;
