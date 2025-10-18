@@ -32,7 +32,7 @@ The asset provides [Sign in with Discord] using OAuth 2.0 for Android, iOS, Wind
 1) Visit [Discord for developers / Applications](https://discord.com/developers/applications), create a new account if needed
 2) Create a new app if needed, or use an existing app
 3) Navigate to `OAuth2` tab and copy `Client ID` and `Client Secret`
-4) Add `https://hippogames.dev/api/oauth/redirect` to `Redirects`
+4) Add `https://hippogames.dev/api/oauth/redirect` to `Redirects` (for Editor mode, add `http://localhost:20561/` as well)
 5) Return to Unity and configure `Resources/DiscordAuthSettings.asset`
 	- set `Client ID` and `Client Secret`
 	- set `Custom URI Scheme` from Preconditions
