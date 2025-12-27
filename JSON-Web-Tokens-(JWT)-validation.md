@@ -14,3 +14,6 @@ If you need to send `nonce` with token request, refer to `state` description in 
 * JWT validation: https://developers.google.com/identity/openid-connect/openid-connect#validatinganidtoken
 * Public keys for signature validation: https://www.googleapis.com/oauth2/v3/certs
 * JWT debugger: https://jwt.io/
+
+# Yandex
+Yandex signs JWT with a symmetric key (HS256). By default, it uses `Client Secret`. This asset generates a random key in `RequestUserInfo` and automatically validates JWT with it.
