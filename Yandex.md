@@ -79,6 +79,8 @@ This asset is based on web OAuth, which means users are redirected to Yandex Oau
 * Call `YandexAuth.GetAccessToken` instead of `YandexAuth.SignIn` if you need an access token only (and don't need `UserInfo`)
 * You can use `YandexAuth.SavedAuth` to get `TokenResponse` or `UserInfo` (don't forget to check all values for null)
 * Call `YandexAuth.SignOut` when 'Sign out` button is pressed
+* Don't store `Client Secret` in `YandexAuthSettings` (leave it empty, and don't revoke access tokens)
+* If you want to allow changing user accounts without revoking access tokens, ask users to revoke access tokens manually from [Yandex ID](https://id.yandex.ru/personal/data-access)
 
 ### Next steps (optional)
 * You can add extra access scopes in `Resources/YandexAuthSettings.asset`
