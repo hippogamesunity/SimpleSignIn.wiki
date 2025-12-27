@@ -1,7 +1,7 @@
 ### Welcome to Simple Yandex Sign-In wiki!
 The asset provides Yandex sign-in with OAuth 2.0 for Android, iOS, Windows, macOS, Universal Windows Platform (UWP) and WebGL apps made with Unity. You can also get access tokens to make REST API calls.
 
-Notice
+### Notice
 This asset is based on web OAuth, which means users are redirected to Yandex Oauth Endpoint in the default web browser. Benefits of this apprcoach are simple setup and minimalism. For native integrations, use [LoginSDK](https://yandex.ru/dev/id/doc/ru/mobileauthsdk/about) avaliable for some platforms (it has much more complicated setup and doesn't specific platforms).
 
 ### Benefits
