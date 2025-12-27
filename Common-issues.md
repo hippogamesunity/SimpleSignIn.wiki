@@ -1,3 +1,4 @@
+* Storing `Client Secret` inside your app is insecure, refer to [Security risks](https://github.com/hippogamesunity/SimpleSignIn/wiki/Security-risks)).
 * Some web browsers may block deep links by default. We guarantee support for Google Chrome, Safari and Firefox (please refer to [Supported browsers](https://github.com/hippogamesunity/SimpleSignIn/wiki/Supported-browsers) section).
 * For security reasons, Google and other platforms allow OAuth in trusted browsers only. We guarantee support for Google Chrome, Safari and Firefox. Requests from embedded browsers (web views) and emulators may be blocked.
 * When using deep linking for **Windows**, `Force Single Instance` should be enabled in `Player Settings`.
