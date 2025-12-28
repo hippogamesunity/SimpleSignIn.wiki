@@ -16,9 +16,9 @@
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Name | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ |
 | Email | ⬤ | ⬤ | ⬤ |  |  | ⬤ |  | ⬤ | ⬤ | ⬤ |
-| Username |  |  |  | ⬤ | ⬤ |  | ◍ | ⬤ |  | ⬤ |
+| Username |  |  |  | ⬤ | ⬤ |  | ◍ | ⬤ | ⬤ |  |
 | Access token | ⬤ | ⬤ | ⬤ | ⬤ |  | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ |
 | Refresh token | ⬤ | ⬤ | ⬤ |  |  | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ |
-| ID Token (JWT) | ⬤ | ⬤ | ⬤ |  |  | ⬤ |  |  |  | ⬤ |
+| ID Token (JWT) | ⬤ | ⬤ | ⬤ |  |  | ⬤ |  |  | ⬤ |  |
 
 ◍ - extra scopes need to be added to receive `username` (refer to platform API docs)
