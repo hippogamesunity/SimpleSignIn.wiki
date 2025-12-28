@@ -53,7 +53,7 @@ This asset is based on web OAuth, which means users are redirected to Yandex Oau
 ### Setup steps
 1) Visit [OAuth Yandex - Яндекс](https://oauth.yandex.ru/)
 2) Navigate to `Applications` and create a new app, select **WEB** type (our asset is based on web OAuth, use Yandex SDK for native integrations)
-3) Add `simple.oauth:/oauth2/yandex` (**USE YOUR** custom URI scheme from Preconditions, but leave the same path `oauth2/yandex`) to `Redirect URI`, optionally add `http://localhost:53100/` to `Redirect URI` for debugging in Unity
+3) Add `simple.oauth:/oauth2/yandex` (**USE YOUR** custom URI scheme from Preconditions, but leave the same path `oauth2/yandex`) to `Redirect URI`, optionally add `http://localhost:53100/` to `Redirect URI` for debugging in Unity and `https://hippogames.dev/api/oauth/redirect` for WebGL builds
 4) Copy `Client Id` and `Client Secret` (optionally)
 5) Return to Unity and configure `Resources/YandexAuthSettings.asset`
 	* Set `Client Id` and `Client Secret` (optionally, insecure)
