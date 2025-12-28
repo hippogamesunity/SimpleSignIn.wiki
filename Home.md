@@ -9,15 +9,16 @@
 * [Simple Microsoft Sign-In](https://github.com/hippogamesunity/SimpleSignIn/wiki/Microsoft)
 * [Simple TikTok Sign-In](https://github.com/hippogamesunity/SimpleSignIn/wiki/TikTok)
 * [Simple Discord Sign-In](https://github.com/hippogamesunity/SimpleSignIn/wiki/Discord)
+* [Simple Discord Yandex](https://github.com/hippogamesunity/SimpleSignIn/wiki/Yandex)
 
 ### User data disclosure
-| Data / Platform | Google | Apple | Facebook | X (Twitter) | Telegram | Microsoft | TikTok | Discord | VK |
-| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Name | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ |
-| Email | ⬤ | ⬤ | ⬤ |  |  | ⬤ |  | ⬤ | ⬤ |
-| Username |  |  |  | ⬤ | ⬤ |  | ◍ | ⬤ |  |
-| Access token | ⬤ | ⬤ | ⬤ | ⬤ |  | ⬤ | ⬤ | ⬤ | ⬤ |
-| Refresh token | ⬤ | ⬤ | ⬤ |  |  | ⬤ | ⬤ | ⬤ | ⬤ |
-| ID Token (JWT) | ⬤ | ⬤ | ⬤ |  |  | ⬤ |  |  |  |
+| Data / Platform | Google | Apple | Facebook | X (Twitter) | Telegram | Microsoft | TikTok | Discord | Yandex | VK |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Name | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ |
+| Email | ⬤ | ⬤ | ⬤ |  |  | ⬤ |  | ⬤ | ⬤ | ⬤ |
+| Username |  |  |  | ⬤ | ⬤ |  | ◍ | ⬤ |  | ⬤ |
+| Access token | ⬤ | ⬤ | ⬤ | ⬤ |  | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ |
+| Refresh token | ⬤ | ⬤ | ⬤ |  |  | ⬤ | ⬤ | ⬤ | ⬤ | ⬤ |
+| ID Token (JWT) | ⬤ | ⬤ | ⬤ |  |  | ⬤ |  |  |  | ⬤ |
 
 ◍ - extra scopes need to be added to receive `username` (refer to platform API docs)
