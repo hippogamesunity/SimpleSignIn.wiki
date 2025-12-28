@@ -56,3 +56,5 @@ This may happen when the user clicks email texts when selecting an account. Unfo
 For Sandbox, you can just use `00000000000000000000000000000000` and `00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000` values. For Production, use `keytool -list -v -keystore [xxx] -keypass [xxx]` (you can find it inside your JDK installation or here: `C:\Program Files\Unity\Hub\Editor\xxx\Editor\Data\PlaybackEngines\AndroidPlayer\OpenJDK\bin\keytool.exe`).
 
 # Yandex
+### How to switch to `yandex.com`?
+Check `Force Com Domain` in YandexAuthSettings.
