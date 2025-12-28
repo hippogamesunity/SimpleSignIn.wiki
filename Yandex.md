@@ -99,6 +99,7 @@ This asset is based on web OAuth, which means users are redirected to Yandex Oau
 * Please refer to [User data disclosure](https://github.com/hippogamesunity/SimpleSignIn/wiki#user-data-disclosure)
 * Don't use default credentials that come with the asset in production, they are for test purposes only and can be disabled/blocked
 * Check [Manual cancellation](https://github.com/hippogamesunity/SimpleSignIn/wiki/Manual-cancellation) if needed
+* For token revocation, it's required to specify `device_id` and `device_name` when creating OAuth request (`SystemInfo.deviceUniqueIdentifier` and `SystemInfo.deviceName` are unsupported for WebGL)
 
 ### Known issues
 * Please visit [Common issues](https://github.com/hippogamesunity/SimpleSignIn/wiki/Common-issues) section
