@@ -7,7 +7,7 @@ For token exchange, it's always possible to use [Authorization Code Flow with Pr
 
 How to reduce risks:
 1. Set minimal access scopes for your OAuth client (usually you need only `user_info` or similar).
-2. Delegate client secrets to OAuth Middleware and do not store it inside your app (under development).
+2. Delegate client secrets to `OAuth Middleware` and do not store them inside your app (under development).
 
 Suggested workarounds if you don't want to store `Client Secret`:
 1. Simply don't refresh and revoke access tokens. For expired tokens, just perform authorization again to get a new token.
