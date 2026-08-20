@@ -11,7 +11,7 @@ Simple Sign-In assets always implement PKCE when possible.
 
 Recommendations:
 1. Set minimal access scopes for your OAuth client (usually you need only `user_info` or similar).
-2. Delegate client secrets to `OAuth Middleware` and do not store them inside your app (under development).
+2. Delegate client secrets to `Authorization Middleware` and do not store them inside your app (under development).
 
 ### Google
 When using the Desktop or Web Application credential type, Google OAuth 2.0 strictly requires providing a client_secret during the token exchange flow. From a security standpoint, desktop apps (as well as WebGL apps made with Unity) are inherently Public Clients, meaning any embedded secret can be easily extracted via reverse engineering or traffic inspection.Google's implementation treats the desktop client_secret as a static identifier (essentially a secondary client ID) rather than a true confidential password. To mitigate the risks of this compromise, the flow relies heavily on the loopback IP/custom URI redirect_uri restrictions. To ensure robust security, developers must always combine this flow with PKCE (Proof Key for Code Exchange). PKCE dynamically protects the authorization code exchange process, rendering the leaked static client_secret useless for session interception.
@@ -19,6 +19,6 @@ When using the Desktop or Web Application credential type, Google OAuth 2.0 stri
 [Google OAuth 2.0 Authorization Code (with PKCE) requires a client secret [duplicate]](https://stackoverflow.com/questions/76528208/google-oauth-2-0-authorization-code-with-pkce-requires-a-client-secret)
 
 ### Hiding private keys
-You can delegate operations that require private keys to `OAuth Middleware`. Just press `Hide Client Secrets` from `AuthSettings`. Your private key will be stored on our backend, while your app receives a key ID and does not store private keys anymore. When required, you delegate `OAuth Middleware` operations like `CodeExchange` or `RefreshAccessToken` by passing the key ID.
+You can delegate operations that require private keys to `Authorization Middleware`. Just press `Hide Client Secrets` from `AuthSettings`. Your private key will be stored on our backend, while your app receives a key ID and does not store private keys anymore. When required, you delegate `OAuth Middleware` operations like `CodeExchange` or `RefreshAccessToken` by passing the key ID.
 
 Implemented in: Simple Sign-In with Google.
