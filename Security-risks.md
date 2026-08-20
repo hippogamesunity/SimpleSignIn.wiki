@@ -18,5 +18,6 @@ When using the Desktop or Web Application credential type, Google OAuth 2.0 stri
 
 [Google OAuth 2.0 Authorization Code (with PKCE) requires a client secret [duplicate]](https://stackoverflow.com/questions/76528208/google-oauth-2-0-authorization-code-with-pkce-requires-a-client-secret)
 
-### Hiding private keys (Google)
+### Hiding private keys
+Supported assets: Simple Sign-In with Google.
 You can delegate operations that require private keys to `OAuth Middleware`. Just press `Hide Client Secrets` from `AuthSettings`. Your private key will be stored on our backend, while your app receives a key ID and does not store private keys anymore. When required, you delegate `OAuth Middleware` operations like `CodeExchange` or `RefreshAccessToken` by passing the key ID.
