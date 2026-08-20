@@ -1,14 +1,19 @@
 ### Storing client secrets
-In some scenarios, `AuthSettings` may contain `Client Secret` (or `Private Key`) used to refresh and revoke access tokens. Some platforms require `Client Secret` to refresh and revoke access tokens, and other don't.
+In some scenarios, `AuthSettings` may contain `Client Secret` (or `Private Key`) that can be used for token exhange, refreshing and revoking access tokens. Some platforms require `Client Secret` to refresh and revoke access tokens, and other don't.
 
 > Discovering an OAuth client secret is insecure because it allows attackers to impersonate your legitimate application, steal user data, and perform actions on their behalf, especially in "public clients" (SPAs, mobile/desktop apps) where secrets are easily extracted from code, leading to unauthorized token access and phishing via stolen codes and controlled redirect URLs, effectively bypassing security layers.
 
-For token exchange, it's always possible to use [Authorization Code Flow with Proof Key for Code Exchange](https://auth0.com/docs/get-started/authentication-and-authorization-flow/authorization-code-flow-with-pkce) for all platforms, so you don't need `Client Secret`.
+However, some platforms require `Client Secret` (or `Private Key`) in specific cases, even if PKCE (Proof Key for Code Exchange) is used.
 
-How to reduce risks:
+Simple Sign-In assets always implement PKCE when possible.
+
+> PKCE does not hide or protect the embedded client_secret from being extracted via reverse engineering. Instead, it ensures that even if the client_secret is leaked, an attacker cannot misuse it to intercept and exploit authorization codes from other users.
+
+Recommendations:
 1. Set minimal access scopes for your OAuth client (usually you need only `user_info` or similar).
 2. Delegate client secrets to `OAuth Middleware` and do not store them inside your app (under development).
 
-Suggested workarounds if you don't want to store `Client Secret`:
-1. Simply don't refresh and revoke access tokens. For expired tokens, just perform authorization again to get a new token.
-2. Move token refresh and revoke functionality to your backend (where you can safely store `Client Secret`).
+### Google
+When using the Desktop or Web Application credential type, Google OAuth 2.0 strictly requires providing a client_secret during the token exchange flow. From a security standpoint, desktop apps (as well as WebGL apps made with Unity) are inherently Public Clients, meaning any embedded secret can be easily extracted via reverse engineering or traffic inspection.Google's implementation treats the desktop client_secret as a static identifier (essentially a secondary client ID) rather than a true confidential password. To mitigate the risks of this compromise, the flow relies heavily on the loopback IP/custom URI redirect_uri restrictions. To ensure robust security, developers must always combine this flow with PKCE (Proof Key for Code Exchange). PKCE dynamically protects the authorization code exchange process, rendering the leaked static client_secret useless for session interception.
+
+[Google OAuth 2.0 Authorization Code (with PKCE) requires a client secret [duplicate]](https://stackoverflow.com/questions/76528208/google-oauth-2-0-authorization-code-with-pkce-requires-a-client-secret)
